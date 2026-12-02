@@ -1,3 +1,9 @@
+## Unreleased
+
+### Changed
+
+-   Compatible with next major release of nRF Connect for Desktop.
+
 ## 1.1.1 - 2026-10-01
 
 -   Updated Matter documentation and sample links to the `ncs-matter` add-on
